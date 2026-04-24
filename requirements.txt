@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+transformers
+torch
+pillow
+requests
+python-whois
+# Price comparison powered by SerpAPI - no more web scraping needed
